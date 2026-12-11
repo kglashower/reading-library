@@ -1,0 +1,22 @@
+{
+  "order": 3,
+  "title": "Accelerate",
+  "subtitle": "Building Strategic Agility for a Faster-Moving World",
+  "author": "John P. Kotter",
+  "spine_author": "Kotter",
+  "course": "MISS 7013",
+  "course_name": "Missional Theology",
+  "term": "Fall 2026",
+  "citation": "Kotter, John P. *Accelerate: Building Strategic Agility for a Faster-Moving World*. Boston: Harvard Business Review Press, 2014.",
+  "thesis": "A structure designed for efficiency cannot drive the adaptation a fast-changing world requires.",
+  "video": "video.mp4",
+  "poster": "poster.jpg",
+  "runtime_seconds": 309,
+  "spine": {
+    "color": "#22344F",
+    "ink": "#E9E4D6",
+    "height": 86,
+    "width": 52,
+    "motif": "loop"
+  }
+}

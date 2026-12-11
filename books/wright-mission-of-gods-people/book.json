@@ -1,0 +1,22 @@
+{
+  "order": 1,
+  "title": "The Mission of God's People",
+  "subtitle": "A Biblical Theology of the Church's Mission",
+  "author": "Christopher J. H. Wright",
+  "spine_author": "Wright",
+  "course": "MISS 7013",
+  "course_name": "Missional Theology",
+  "term": "Fall 2026",
+  "citation": "Wright, Christopher J. H. *The Mission of God's People: A Biblical Theology of the Church's Mission*. Grand Rapids: Zondervan, 2010.",
+  "thesis": "Mission is not a department or a program. It is what a whole people are for.",
+  "video": "video.mp4",
+  "poster": "poster.jpg",
+  "runtime_seconds": 175,
+  "spine": {
+    "color": "#2F4A3A",
+    "ink": "#EFE6D2",
+    "height": 94,
+    "width": 62,
+    "motif": "segments"
+  }
+}

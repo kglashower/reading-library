@@ -1,0 +1,22 @@
+{
+  "order": 4,
+  "title": "A Public Missiology",
+  "subtitle": "How Local Churches Witness to a Complex World",
+  "author": "Gregg Okesson",
+  "spine_author": "Okesson",
+  "course": "MISS 7013",
+  "course_name": "Missional Theology",
+  "term": "Fall 2026",
+  "citation": "Okesson, Gregg. *A Public Missiology: How Local Churches Witness to a Complex World*. Grand Rapids: Baker Academic, 2020.",
+  "thesis": "We were built to deliver the gospel well, and delivery makes a gospel thin.",
+  "video": "video.mp4",
+  "poster": "poster.jpg",
+  "runtime_seconds": 304,
+  "spine": {
+    "color": "#C29A5B",
+    "ink": "#2A2118",
+    "height": 91,
+    "width": 60,
+    "motif": "weave"
+  }
+}

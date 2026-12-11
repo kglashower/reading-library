@@ -1,0 +1,22 @@
+{
+  "order": 2,
+  "title": "The Rise and Triumph of the Modern Self",
+  "subtitle": "Cultural Amnesia, Expressive Individualism, and the Road to Sexual Revolution",
+  "author": "Carl R. Trueman",
+  "spine_author": "Trueman",
+  "course": "MISS 7013",
+  "course_name": "Missional Theology",
+  "term": "Fall 2026",
+  "citation": "Trueman, Carl R. *The Rise and Triumph of the Modern Self: Cultural Amnesia, Expressive Individualism, and the Road to Sexual Revolution*. Wheaton, IL: Crossway, 2020.",
+  "thesis": "Expressive individualism is not the problem out there. It is the water we all swim in.",
+  "video": "video.mp4",
+  "poster": "poster.jpg",
+  "runtime_seconds": 368,
+  "spine": {
+    "color": "#6B2B2B",
+    "ink": "#F1E4D3",
+    "height": 100,
+    "width": 74,
+    "motif": "relay"
+  }
+}

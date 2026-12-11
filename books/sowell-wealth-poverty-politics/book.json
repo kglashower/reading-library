@@ -1,0 +1,22 @@
+{
+  "order": 5,
+  "title": "Wealth, Poverty and Politics",
+  "subtitle": "",
+  "author": "Thomas Sowell",
+  "spine_author": "Sowell",
+  "course": "MISS 7013",
+  "course_name": "Missional Theology",
+  "term": "Fall 2026",
+  "citation": "Sowell, Thomas. *Wealth, Poverty and Politics*. Rev. and enl. ed. New York: Basic Books, 2016.",
+  "thesis": "We arrive from outside with something good, and control less of the outcome than we think.",
+  "video": "video.mp4",
+  "poster": "poster.jpg",
+  "runtime_seconds": 297,
+  "spine": {
+    "color": "#9A4E2E",
+    "ink": "#F3E7D5",
+    "height": 93,
+    "width": 70,
+    "motif": "gate"
+  }
+}
